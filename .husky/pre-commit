@@ -1,1 +1,1 @@
-npx cspell --no-progress .
+pnpm lint-staged

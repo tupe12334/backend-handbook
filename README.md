@@ -8,16 +8,28 @@ Built with [Docusaurus](https://docusaurus.io/).
 
 ```bash
 # Install dependencies
-bun install
+pnpm install
 
 # Start dev server
-bun start
+pnpm start
 
 # Build for production
-bun run build
+pnpm build
 
 # Serve production build locally
-bun run serve
+pnpm serve
+```
+
+## Code Quality
+
+This project uses [husky](https://typicode.github.io/husky/) with [lint-staged](https://github.com/lint-staged/lint-staged) to run spell checking on staged files before each commit.
+
+```bash
+# Run spell check on all files
+pnpm spell
+
+# Run spell check with suggestions
+pnpm spell:check
 ```
 
 ## Deployment
@@ -25,7 +37,7 @@ bun run serve
 Deploy to GitHub Pages:
 
 ```bash
-GIT_USER=<username> bun run deploy
+GIT_USER=<username> pnpm deploy
 ```
 
 Each markdown file should have frontmatter:

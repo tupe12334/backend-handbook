@@ -1,0 +1,22 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "Smilga",
+    "docusaurus",
+    "infima",
+    "clsx",
+    "prism",
+    "tupe",
+    "frontmatter"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "build",
+    ".docusaurus",
+    "*.lock",
+    "bun.lockb",
+    "package-lock.json",
+    "**/*.svg"
+  ]
+}

@@ -2,13 +2,17 @@
   "version": "0.2",
   "language": "en",
   "words": [
-    "Smilga",
-    "docusaurus",
-    "infima",
     "clsx",
+    "docusaurus",
+    "frontmatter",
+    "infima",
+    "ofek",
+    "Ofeks",
     "prism",
-    "tupe",
-    "frontmatter"
+    "Procfile",
+    "shoutout",
+    "Smilga",
+    "tupe"
   ],
   "ignorePaths": [
     "node_modules",

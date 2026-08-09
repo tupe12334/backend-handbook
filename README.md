@@ -48,3 +48,7 @@ sidebar_position: 2
 title: Chapter Title
 ---
 ```
+
+## Related projects
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops (from the same author).

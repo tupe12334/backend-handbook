@@ -37,7 +37,7 @@ pnpm spell:check
 Deploy to GitHub Pages:
 
 ```bash
-GIT_USER=<username> pnpm deploy
+GIT_USER=<username> pnpm run deploy
 ```
 
 Each markdown file should have frontmatter:
